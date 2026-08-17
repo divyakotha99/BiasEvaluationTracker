@@ -45,3 +45,11 @@ A sample hiring dataset is provided in `data/sample_hiring_data.csv`.
 - `tests/`: Unit tests
 - `requirements.txt`: Dependencies
 - `README.md`: This file
+
+- # Bias Evaluation Tracker
+
+### Live Demo
+🔗 [Click here to use the live application](https://biasevaluationtracker-9qnwgbyqwwug6udmkvddxi.streamlit.app/)
+
+### About the Project
+Bias Evaluation Tracker is a Streamlit web application designed to analyze, detect, and visualize bias in datasets and machine learning models.
