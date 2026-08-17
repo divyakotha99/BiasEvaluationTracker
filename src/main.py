@@ -1,7 +1,7 @@
-from src.data_loader import DataLoader
-from src.bias_detector import BiasDetector
-from src.visualizer import Visualizer
-from src.model import ModelTrainer
+from data_loader import DataLoader
+from bias_detector import BiasDetector
+from visualizer import Visualizer
+from model import ModelTrainer
 
 def main():
     # Load sample data

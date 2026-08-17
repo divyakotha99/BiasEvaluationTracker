@@ -37,7 +37,7 @@ class ModelTrainer:
         self.predictions = self.model.predict(X_test)
         accuracy = accuracy_score(y_test, self.predictions)
         print(f"Model Accuracy: {accuracy}")
-        return self.model
+        return accuracy
 
     def train_decision_tree(self):
         """
@@ -51,7 +51,7 @@ class ModelTrainer:
         self.predictions = self.model.predict(X_test)
         accuracy = accuracy_score(y_test, self.predictions)
         print(f"Model Accuracy: {accuracy}")
-        return self.model
+        return accuracy
 
     def evaluate_bias_in_predictions(self, sensitive_attr):
         """
@@ -73,7 +73,7 @@ class ModelTrainer:
         test_data[sensitive_attr] = self.data.loc[test_data.index, sensitive_attr]
 
         # Use BiasDetector on predictions
-        from .bias_detector import BiasDetector
+        from bias_detector import BiasDetector
         detector = BiasDetector(test_data, sensitive_attr, 'prediction')
         detector.group_by_sensitive()
         di = detector.disparate_impact()
